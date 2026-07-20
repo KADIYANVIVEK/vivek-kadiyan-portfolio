@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import profile from "../../assets/images/profile.png";
-import { technologies } from "../../data/heroData";
 import HeroBackground from "./HeroBackground";
 import HeroContent from "./HeroContent";
 
@@ -8,26 +7,21 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-[#050816] pt-32 pb-36"
+      className="relative overflow-hidden bg-[#050816] pt-24 pb-24 md:pt-32 md:pb-32"
     >
       <HeroBackground />
 
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2">
-        {/* Left Side */}
+      <div className="mx-auto grid max-w-7xl items-center gap-16 px-4 sm:px-6 lg:grid-cols-2 lg:gap-24">
+        
+        {/* Image Section */}
+        <div className="order-1 relative flex items-center justify-center lg:order-2">
 
-        <HeroContent />
-
-        {/* Right Side */}
-
-        <div className="relative flex items-center justify-center">
           {/* Glow */}
+          <div className="absolute h-56 w-56 rounded-full bg-blue-600/20 blur-3xl sm:h-72 sm:w-72 lg:h-96 lg:w-96"></div>
 
-          <div className="absolute h-96 w-96 rounded-full bg-blue-600/20 blur-3xl"></div>
-
-          <div className="absolute h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl"></div>
+          <div className="absolute h-44 w-44 rounded-full bg-cyan-500/20 blur-3xl sm:h-56 sm:w-56 lg:h-72 lg:w-72"></div>
 
           {/* Image */}
-
           <motion.img
             src={profile}
             alt="Profile"
@@ -39,54 +33,68 @@ const Hero = () => {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="relative z-10 w-107.5 drop-shadow-[0_20px_60px_rgba(59,130,246,0.35)]"
+            className="relative z-10 w-64 sm:w-72 md:w-80 lg:w-107.5 drop-shadow-[0_20px_60px_rgba(59,130,246,0.35)]"
           />
 
           {/* Stats Card */}
-
           <motion.div
-            initial={{
-              opacity: 0,
-              y: 30,
-            }}
-            animate={{
-              opacity: 1,
-              y: 0,
-            }}
-            transition={{
-              duration: 0.8,
-            }}
-            className="absolute -bottom-14 z-20 w-full max-w-xl rounded-3xl border border-white/10 bg-[#0B1220]/80 p-6 backdrop-blur-xl"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="absolute -bottom-12 z-20 w-[95%] rounded-3xl border border-white/10 bg-[#0B1220]/80 p-5 backdrop-blur-xl sm:w-full sm:max-w-xl"
           >
-            <div className="grid grid-cols-4 gap-6 text-center">
-              <div>
-                <h3 className="text-3xl font-bold text-white">4+</h3>
+            <div className="grid grid-cols-2 gap-5 text-center md:grid-cols-4">
 
-                <p className="mt-2 text-sm text-gray-400">Years Experience</p>
+              <div>
+                <h3 className="text-2xl font-bold text-white md:text-3xl">
+                  4+
+                </h3>
+
+                <p className="mt-2 text-xs text-gray-400 sm:text-sm">
+                  Years Experience
+                </p>
               </div>
 
               <div>
-                <h3 className="text-3xl font-bold text-white">08+</h3>
+                <h3 className="text-2xl font-bold text-white md:text-3xl">
+                  08+
+                </h3>
 
-                <p className="mt-2 text-sm text-gray-400">Projects</p>
+                <p className="mt-2 text-xs text-gray-400 sm:text-sm">
+                  Projects
+                </p>
               </div>
 
               <div>
-                <h3 className="text-3xl font-bold text-white">10+</h3>
+                <h3 className="text-2xl font-bold text-white md:text-3xl">
+                  10+
+                </h3>
 
-                <p className="mt-2 text-sm text-gray-400">Technologies</p>
+                <p className="mt-2 text-xs text-gray-400 sm:text-sm">
+                  Technologies
+                </p>
               </div>
 
               <div>
-                <h3 className="text-3xl font-bold text-white">100%</h3>
+                <h3 className="text-2xl font-bold text-white md:text-3xl">
+                  100%
+                </h3>
 
-                <p className="mt-2 text-sm text-gray-400">
+                <p className="mt-2 text-xs text-gray-400 sm:text-sm">
                   Client Satisfaction
                 </p>
               </div>
+
             </div>
           </motion.div>
+
         </div>
+
+        {/* Content */}
+        <div className="order-2 lg:order-1">
+          <HeroContent />
+        </div>
+
       </div>
     </section>
   );
