@@ -3,7 +3,11 @@ import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
 import Skills from "./components/Skills/Skills";
 import Experience from "./components/Experience/Experience";
+import Resume from "./components/Resume/Resume";
 import Projects from "./components/Projects/Projects";
+import Education from "./components/Education/Education";
+import Contact from "./components/Contact/Contact";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
@@ -14,6 +18,10 @@ function App() {
       <Skills />
       <Experience />
       <Projects />
+      <Resume />
+      <Education />
+      <Contact />
+      <Footer />
     </main>
   );
 }

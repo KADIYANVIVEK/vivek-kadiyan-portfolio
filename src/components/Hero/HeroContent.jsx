@@ -37,7 +37,7 @@ const HeroContent = () => {
         </button>
 
         <button className="rounded-xl border border-white/20 px-8 py-4 font-semibold text-white transition-all duration-300 hover:border-blue-500 hover:bg-blue-500/10">
-          Download Resume
+          Resume
         </button>
       </div>
 

@@ -39,7 +39,7 @@ const Hero = () => {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="relative z-10 w-[430px] drop-shadow-[0_20px_60px_rgba(59,130,246,0.35)]"
+            className="relative z-10 w-107.5 drop-shadow-[0_20px_60px_rgba(59,130,246,0.35)]"
           />
 
           {/* Stats Card */}
