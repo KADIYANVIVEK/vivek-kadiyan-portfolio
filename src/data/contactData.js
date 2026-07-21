@@ -40,6 +40,6 @@ export const contactInfo = [
     icon: FaGithub,
     title: "GitHub",
     value: "github.com/VivekKadiyan",
-    link: "https://github.com/KADIYANVIVEK",
+    link: "https://github.com/kadiyanvivek",
   },
 ];
