@@ -24,7 +24,7 @@ export const projects = [
 
     image: "/projects/techytravels.png",
 
-    github: "#",
+    github: "",
 
     live: "https://www.techytravels.com",
   },
@@ -54,7 +54,7 @@ export const projects = [
 
     image: "/projects/travmonde.png",
 
-    github: "#",
+    github: "",
 
     live: "https://www.travmonde.com/",
   },
@@ -83,7 +83,7 @@ export const projects = [
 
     image: "/projects/dashboard.png",
 
-    github: "#",
+    github: "",
 
     live: "#",
   },
