@@ -93,15 +93,15 @@ const ProjectCard = ({ project }) => {
             Live Demo
           </a>
 
-          <a
+          {/*<a
             href={project.github}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full rounded-xl border border-blue-500 px-5 py-3 text-center font-medium text-blue-400 transition-all duration-300 hover:bg-blue-500 hover:text-white sm:w-auto"
           >
             GitHub
-          </a>
-
+          </a> */}
+          
         </div>
 
       </div>
