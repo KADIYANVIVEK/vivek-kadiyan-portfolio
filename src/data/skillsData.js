@@ -34,6 +34,7 @@ export const skillCategories = [
     skills: [
       { name: ".NET Core", icon: SiDotnet },
       { name: "ASP.NET Core", icon: SiDotnet },
+      { name: "NodeJs", icon: FaJs },
     ],
   },
   {
