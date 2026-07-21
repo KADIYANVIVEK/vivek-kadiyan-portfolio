@@ -54,7 +54,7 @@ const Hero = () => {
 
               <div>
                 <h3 className="text-2xl font-bold text-white md:text-3xl">
-                  5+
+                  4+
                 </h3>
 
                 <p className="mt-2 text-xs text-gray-400 sm:text-sm">
