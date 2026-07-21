@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import profile from "../../assets/images/profile.png";
 import HeroBackground from "./HeroBackground";
 import HeroContent from "./HeroContent";
+import { fadeRight, fadeUp } from "../../animations/variants";
 
 const Hero = () => {
   return (
@@ -12,16 +13,21 @@ const Hero = () => {
       <HeroBackground />
 
       <div className="mx-auto grid max-w-7xl items-center gap-16 px-4 sm:px-6 lg:grid-cols-2 lg:gap-24">
-        
-        {/* Image Section */}
-        <div className="order-1 relative flex items-center justify-center lg:order-2">
 
+        {/* Image Section */}
+        <motion.div
+          variants={fadeRight}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          className="order-1 relative flex items-center justify-center lg:order-2"
+        >
           {/* Glow */}
           <div className="absolute h-56 w-56 rounded-full bg-blue-600/20 blur-3xl sm:h-72 sm:w-72 lg:h-96 lg:w-96"></div>
 
           <div className="absolute h-44 w-44 rounded-full bg-cyan-500/20 blur-3xl sm:h-56 sm:w-56 lg:h-72 lg:w-72"></div>
 
-          {/* Image */}
+          {/* Profile Image */}
           <motion.img
             src={profile}
             alt="Profile"
@@ -38,9 +44,10 @@ const Hero = () => {
 
           {/* Stats Card */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.3 }}
             className="absolute -bottom-12 z-20 w-[95%] rounded-3xl border border-white/10 bg-[#0B1220]/80 p-5 backdrop-blur-xl sm:w-full sm:max-w-xl"
           >
             <div className="grid grid-cols-2 gap-5 text-center md:grid-cols-4">
@@ -87,8 +94,7 @@ const Hero = () => {
 
             </div>
           </motion.div>
-
-        </div>
+        </motion.div>
 
         {/* Content */}
         <div className="order-2 lg:order-1">
