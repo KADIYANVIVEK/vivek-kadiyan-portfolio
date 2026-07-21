@@ -6,62 +6,50 @@ const About = () => {
   return (
     <section
       id="about"
-      className="bg-[#050816] py-28"
+      className="bg-[#050816] py-20 md:py-28"
     >
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {/* Heading */}
+        <div className="mb-14 text-center md:mb-20">
 
-        <div className="mb-20 text-center">
-
-          <span className="rounded-full border border-blue-500/30 bg-blue-500/10 px-5 py-2 text-sm text-blue-400">
-
+          <span className="rounded-full border border-blue-500/30 bg-blue-500/10 px-5 py-2 text-xs font-medium text-blue-400 sm:text-sm">
             About Me
-
           </span>
 
-          <h2 className="mt-6 text-5xl font-bold">
-
+          <h2 className="mt-6 text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
             Know Me Better
-
           </h2>
 
-          <p className="mx-auto mt-5 max-w-3xl text-gray-400">
-
+          <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-gray-400 sm:text-lg">
             Passionate Full Stack Developer with 4+ years of experience
             building scalable web applications using React, .NET and Azure.
-
           </p>
 
         </div>
 
         {/* Grid */}
-
-        <div className="grid gap-12 lg:grid-cols-3">
+        <div className="grid items-center gap-10 lg:grid-cols-3 lg:gap-14">
 
           {/* Left */}
-
-          <div className="rounded-3xl border border-white/10 bg-[#0B1220] p-6">
+          <div className="mx-auto w-full max-w-sm rounded-3xl border border-white/10 bg-[#0B1220] p-5">
 
             <img
               src={profile}
               alt="About"
-              className="rounded-2xl"
+              className="w-full rounded-2xl object-cover"
             />
 
           </div>
 
           {/* Center */}
+          <div className="text-center lg:text-left">
 
-          <div>
-
-            <h3 className="text-3xl font-bold">
-
+            <h3 className="text-2xl font-bold text-white sm:text-3xl">
               Building Modern Digital Products
-
             </h3>
 
-            <p className="mt-8 leading-8 text-gray-400">
+            <p className="mt-6 text-base leading-7 text-gray-400 sm:text-lg sm:leading-8">
 
               I specialize in React.js, ASP.NET Core,
               TypeScript, SQL Server and Azure.
@@ -72,7 +60,7 @@ const About = () => {
 
             </p>
 
-            <p className="mt-6 leading-8 text-gray-400">
+            <p className="mt-6 text-base leading-7 text-gray-400 sm:text-lg sm:leading-8">
 
               I love writing reusable code,
               improving performance and building
@@ -80,7 +68,7 @@ const About = () => {
 
             </p>
 
-            <button className="mt-10 rounded-xl bg-linear-to-r from-blue-600 to-blue-500 px-8 py-4 font-semibold transition hover:scale-105">
+            <button className="mt-8 w-full rounded-xl bg-linear-to-r from-blue-600 to-blue-500 px-8 py-4 font-semibold text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-blue-500/30 sm:w-auto">
 
               Download Resume
 
@@ -89,18 +77,15 @@ const About = () => {
           </div>
 
           {/* Right */}
-
-          <div className="rounded-3xl border border-white/10 bg-[#0B1220] p-8">
+          <div className="rounded-3xl border border-white/10 bg-[#0B1220] p-6 sm:p-8">
 
             {aboutInfo.map((item) => (
-
               <AboutCard
                 key={item.id}
                 icon={item.icon}
                 title={item.title}
                 value={item.value}
               />
-
             ))}
 
           </div>
