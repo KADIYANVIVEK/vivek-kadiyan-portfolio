@@ -1,6 +1,6 @@
 import profile from "../../assets/images/about.png";
 import AboutCard from "./AboutCard";
-import { aboutInfo } from "../../data/aboutData";
+import { aboutInfo } from "../../data/aboutdata";
 
 const About = () => {
   return (
