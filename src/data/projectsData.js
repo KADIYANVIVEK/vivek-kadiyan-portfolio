@@ -1,7 +1,7 @@
 export const projects = [
   {
     id: 1,
-    title: "TechyTravels",
+    title: "TechyTravels(ARTSYT)",
     subtitle: "Travel Technology Advisory Platform",
 
     description:
